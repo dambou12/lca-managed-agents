@@ -1,17 +1,17 @@
 {
-  "name": "TODO: your company's name",
-  "colors": {
-    "primary": "#TODO",
-    "accent": "#TODO",
-    "background": "#TODO",
-    "surface": "#TODO",
-    "text": "#TODO",
-    "muted": "#TODO"
+  "name": "Dambou Family",
+   "colors": {
+    "primary": "#1F4E79",
+    "accent": "#F2A541",
+    "background": "#FFFFFF",
+    "surface": "#F5F7FA",
+    "text": "#1A1A1A",
+    "muted": "#6B7280"
   },
-  "fonts": {
-    "heading": "TODO: a font name from Google Fonts",
-    "body": "TODO: a font name from Google Fonts"
-  },
+ "fonts": {
+  "heading": "Playfair Display",
+  "body": "Inter"
+},
   "formats": {
     "social-card": [1200, 630],
     "square": [1080, 1080],
